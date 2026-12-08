@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: felix}
 layers:
-  DEFAULT:
+  DEF:
   - TAB
   - '1'
   - '2'
@@ -12,7 +12,7 @@ layers:
   - '8'
   - '9'
   - '0'
-  - {t: NUM, h: toggle}
+  - {t: DIR, h: toggle}
   - ESC
   - Q
   - W
@@ -42,7 +42,7 @@ layers:
   - X
   - C
   - V
-  - ','
+  - {t: ',', h: .}
   - LGUI
   - SPACE
   - .
@@ -50,8 +50,8 @@ layers:
   - N
   - M
   - /
-  - {t: \, h: NAV}
-  NAV:
+  - {t: \, h: SYM}
+  SYM:
   - F11
   - F1
   - F2
@@ -85,7 +85,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''''
   - '-'
   - +
   - {t: ▽, type: trans}
@@ -102,7 +102,7 @@ layers:
   - {t: ▽, type: trans}
   - _
   - {type: held}
-  NUM:
+  DIR:
   - ESC
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
