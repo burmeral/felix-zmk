@@ -36,10 +36,10 @@ layers:
   - J
   - K
   - L
-  - ENTER
+  - {t: ENTER, h: RIGHT SHIFT}
   - LCTRL
   - {t: Z, h: LEFT ALT}
-  - X
+  - {t: X, h: LGUI}
   - C
   - V
   - {t: ',', h: .}
@@ -71,9 +71,9 @@ layers:
   - {t: ▽, type: trans}
   - '&bootloader'
   - '&bootloader'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - '`'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - '['
   - ']'
   - {t: ▽, type: trans}
@@ -82,10 +82,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - SYS
   - ''''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - '-'
   - +
   - {t: ▽, type: trans}
@@ -97,7 +97,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - \
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - _
@@ -154,6 +154,12 @@ layers:
   - UP
   - RIGHT
   SYS:
+  - BT CLR
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - BT CLR ALL
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -178,6 +184,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -196,11 +203,4 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
